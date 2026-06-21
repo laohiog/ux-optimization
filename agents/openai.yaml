@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Optimization"
+  short_description: "Audit, redesign, harden, and implement product UX"
+  default_prompt: "Use $ux-optimization to perform a Design Read, route the right UX workflow, and produce evidence-based improvements for this interface."
