@@ -31,3 +31,15 @@ Evidence: field schema, validation model, persistence behavior, errors, and lega
 “Improve mobile onboarding for a personal finance app. It currently asks for permissions and account linking before showing value.”
 
 Evidence: screen flow, permission needs, activation event, platform, and interruption behavior.
+
+## B6 Desktop Utility
+
+“Redesign this Windows credential utility so it is clearer and more designed, without changing its defaults, network behavior, or destructive-action semantics.”
+
+Evidence: Python/Tkinter source, baseline screenshot, persisted defaults, runtime states, and supported window sizes.
+
+## B7 Established Web Product Polish
+
+“Polish this existing settings surface. Keep its design system and workflow, but make the hierarchy and component craft feel intentional.”
+
+Evidence: source, design tokens, default/error/loading/disabled screenshots, viewport set, and current interaction behavior.

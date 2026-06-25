@@ -1,82 +1,28 @@
 # UX Severity Rubric
 
-Severity describes user harm. Priority combines severity with frequency, reach, recoverability, confidence, and sequencing. Effort is separate.
+Severity describes user harm. Priority also considers frequency, reach, recoverability, confidence, dependency, and sequencing. Effort remains separate.
 
 ## Critical / P0
 
-Fix before release or immediately when an issue:
-
-- blocks the primary task;
-- creates material risk of data loss, financial loss, privacy exposure, legal failure, or physical harm;
-- makes the core task inaccessible to a major assistive-technology or input group;
-- uses deception, hidden cost, coercion, forced continuity, or obstructive cancellation;
-- traps users without recovery;
-- breaks the service chain required to deliver the promised outcome.
-
-Examples: payment cannot complete; destructive action has no review or recovery; form errors erase all entered data; core action requires hover.
+Fix before release or immediately when an issue blocks the primary task; risks material data, financial, privacy, legal, or physical harm; blocks a major accessibility group; uses deception or obstruction; traps users without recovery; or breaks the service chain required for the promised outcome.
 
 ## High / P1
 
-Prioritize in the next iteration when an issue:
-
-- allows completion only through major confusion, repeated failure, or external help;
-- adds substantial friction to frequent work;
-- omits feedback for saving, loading, payment, syncing, permission, or destructive actions;
-- uses labels or navigation that conflict with the user’s mental model;
-- undermines a trust-critical decision;
-- creates a broad accessibility barrier without fully blocking all users.
+Prioritize next when completion requires major confusion, repeated failure, or external help; frequent work has substantial friction; saving, syncing, payment, permission, or destructive feedback is absent; labels conflict with mental models; trust is undermined; or accessibility broadly limits use.
 
 ## Medium / P2
 
-Fix after P0/P1 or alongside related work when:
-
-- the flow works but requires extra reading, guessing, scrolling, clicks, or rework;
-- hierarchy, grouping, density, or affordance slows scanning;
-- an empty, loading, success, or partial state is weak but recoverable;
-- inconsistent components or copy create friction;
-- responsiveness or long content is awkward but usable.
+Fix after P0/P1 when the flow works but requires extra reading, guessing, scrolling, clicks, or rework; hierarchy or affordance slows scanning; an edge state is weak but recoverable; or responsiveness and long content are awkward but usable.
 
 ## Low / P3
 
-Schedule as polish when:
+Schedule as polish when impact on completion and trust is small: minor spacing, icon, tone, motion, or delight after hygiene passes.
 
-- impact on completion or trust is small;
-- the issue is a minor spacing, icon, tonal, or motion inconsistency;
-- the change adds delight after hygiene passes.
+## Adjustment
 
-Do not fill a report with P3 observations while P0/P1 issues remain.
+- Increase priority for high frequency, broad reach, low recoverability, consequential context, direct evidence, or dependency blocking.
+- Reduce confidence when evidence is heuristic or the state was not run.
+- Use effort only as a tie-breaker among similar impact.
+- Do not fill a report with P3 while P0/P1 remains.
 
-## Priority Adjustment
-
-Adjust after assigning severity:
-
-- Frequency: how often the issue appears.
-- Reach: how many users or roles it affects.
-- Recoverability: whether users can retry, undo, or use another path.
-- Context risk: money, identity, privacy, legal, safety, work-critical data.
-- Confidence: direct runtime evidence vs heuristic inference.
-- Dependency: whether another fix must happen first.
-- Effort: only as a tie-breaker among similar impact.
-
-Optional score:
-
-`Impact priority = severity × frequency × non-recoverability × confidence`
-
-Do not present the number as objective truth.
-
-## Finding Contract
-
-Each finding includes:
-
-- location and state;
-- observable evidence;
-- user impact;
-- violated principle or unmet need;
-- severity and priority;
-- confidence;
-- implementation effort separately;
-- exact change;
-- expected benefit;
-- verification.
-
-If a finding depends on unavailable interaction or user data, mark it as a hypothesis.
+Every finding follows the Finding Contract in `ux-core.md` and labels unavailable interaction evidence as a hypothesis.

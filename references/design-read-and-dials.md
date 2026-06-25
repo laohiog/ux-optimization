@@ -1,12 +1,12 @@
 # Design Read And UX Dials
 
-Perform this before every audit, critique, redesign, or implementation. The purpose is to read the room before applying patterns.
+Use for a first substantive pass. In `delta`, reuse the accepted Design Read and state only changes.
 
 ## Design Read
 
-Output a compact block:
-
 ```yaml
+execution_mode: full | delta | verify-only
+visual_depth: off | standard | deep
 surface_type:
 audience_and_context:
 user_goal:
@@ -14,6 +14,9 @@ business_goal:
 primary_path:
 primary_ux_risks:
 visual_language:
+visual_intent:
+scan_path:
+memory_point:
 register: brand | product
 priority_dimension:
 evidence:
@@ -28,112 +31,55 @@ dials:
   ACCESSIBILITY_STRICTNESS:
 ```
 
-### Register
+Use `brand` for identity, value, story, or persuasion. Use `product` for authenticated tasks, dashboards, admin, settings, tables, forms, checkout, editors, and utilities. Classify mixed products per surface.
 
-Use `brand` when design communicates identity, value, story, or persuasion: marketing sites, landing pages, campaigns, portfolios, editorial presentations.
+Choose one leading dimension: UX, visual, copy, accessibility, conversion, efficiency, or engineering-completeness. Other dimensions remain constraints.
 
-Use `product` when design serves a task: authenticated apps, dashboards, admin systems, settings, tables, forms, checkout, editors, and utilities.
+## Dials
 
-For mixed products, classify the surface being changed. A marketing homepage and its account settings can use different registers.
+Use integers 1–10 as directional controls, not measurements.
 
-### Priority Dimension
+- `UX_COMPLEXITY`: required domain and workflow complexity. Low means one focused action; high means expert states, dependencies, permissions, or data operations. Remove accidental, not required, complexity.
+- `VISUAL_DENSITY`: useful information per viewport. Brand/editorial surfaces trend lower; dashboards and expert operations trend higher. Density never excuses illegibility.
+- `DESIGN_VARIANCE`: departure from familiar composition. High-risk product work trends low; expressive brand work may trend high. Control semantics remain familiar.
+- `MOTION_INTENSITY`: motion for feedback, continuity, or expression. Product work normally stays low. Motion cannot delay routine tasks and must respect reduced motion.
+- `TRUST_REQUIREMENT`: transparency, review, provenance, and recovery required by consequence. Payments, privacy, permissions, destructive, and work-critical data trend high.
+- `ACCESSIBILITY_STRICTNESS`: depth of validation beyond the universal baseline. Core keyboard, contrast, names, and zoom always apply.
 
-Choose the leading concern:
-
-- `UX`: task logic, information architecture, decision cost, or recovery;
-- `visual`: hierarchy, composition, typography, or coherence;
-- `copy`: labels, instructions, errors, confirmations, or tone;
-- `accessibility`: keyboard, assistive technology, contrast, motion, zoom, or inclusion;
-- `conversion`: honest comprehension and commitment on acquisition or purchase surfaces;
-- `efficiency`: repeated work, density, shortcuts, defaults, bulk actions, or context preservation;
-- `engineering-completeness`: missing states, responsive behavior, integration, resilience, or verification.
-
-Other dimensions remain constraints even when they are not primary.
-
-## UX Dials
-
-Use integers from 1–10 as directional controls, not scientific scores.
-
-### UX_COMPLEXITY
-
-How much domain or workflow complexity the interface must expose.
-
-- 1–3: one action, few choices, novice or low-frequency use.
-- 4–6: several related tasks with progressive disclosure.
-- 7–10: expert workflows, multiple states, dependencies, permissions, or data operations.
-
-Do not lower this dial by deleting required capability. Reduce accidental complexity first.
-
-### VISUAL_DENSITY
-
-How much useful information appears per viewport.
-
-- 1–3: campaign, editorial, focused onboarding.
-- 4–6: general product, form, commerce.
-- 7–10: dashboards, tables, monitoring, expert admin.
-
-High density still requires readable text, clear grouping, and usable targets.
-
-### DESIGN_VARIANCE
-
-How far composition may depart from familiar patterns.
-
-- 1–3: regulated, high-risk, settings, checkout, public service.
-- 4–6: mainstream products and restrained brand surfaces.
-- 7–10: expressive campaigns, portfolios, or brand showcases.
-
-Variance changes composition, not basic control semantics or accessibility.
-
-### MOTION_INTENSITY
-
-How much motion supports continuity, feedback, or expression.
-
-- 1–3: state feedback only.
-- 4–6: selective transitions and meaningful reveals.
-- 7–10: choreographed brand experiences where performance and reduced-motion alternatives are verified.
-
-Product surfaces normally stay at 1–4. Motion cannot delay routine work.
-
-### TRUST_REQUIREMENT
-
-How much transparency, assurance, review, and evidence the task requires.
-
-- 1–3: low-consequence exploration.
-- 4–6: saved work, account changes, normal commerce.
-- 7–10: payment, health, identity, privacy, legal, permissions, destructive or bulk operations.
-
-High trust increases clarity, provenance, consequence preview, recovery, and deliberate confirmation.
-
-### ACCESSIBILITY_STRICTNESS
-
-The rigor required beyond the universal accessibility baseline.
-
-- 1–3: never below core keyboard, contrast, names, and zoom requirements.
-- 4–6: WCAG AA-oriented product work and broad audiences.
-- 7–10: public-sector, education, healthcare, known disabled audiences, or explicit AA/AAA procurement requirements.
-
-This dial controls depth of validation, not whether accessibility applies.
+Trust and accessibility constrain variance and motion. Required complexity constrains minimalism. Frequent product work may increase density and reduce variance.
 
 ## Presets
 
 | Scenario | Complexity | Density | Variance | Motion | Trust | Accessibility |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | SaaS landing page | 3 | 3 | 7 | 5 | 5 | 5 |
-| Industrial e-commerce product page | 6 | 6 | 4 | 2 | 8 | 6 |
-| Operations dashboard | 8 | 8 | 3 | 2 | 7 | 6 |
-| Complex application form | 8 | 5 | 2 | 2 | 8 | 7 |
-| Mobile onboarding | 4 | 3 | 5 | 4 | 5 | 7 |
-| Settings page | 6 | 6 | 2 | 1 | 8 | 7 |
+| Industrial e-commerce | 7 | 6 | 4 | 2 | 9 | 6 |
+| Operations dashboard | 8 | 8 | 3 | 2 | 8 | 6 |
+| Complex form | 9 | 5 | 2 | 2 | 9 | 8 |
+| Mobile onboarding | 4 | 3 | 5 | 4 | 6 | 8 |
+| Settings | 6 | 6 | 2 | 1 | 8 | 7 |
 | Checkout | 7 | 5 | 2 | 2 | 10 | 8 |
-| Creative portfolio | 3 | 2 | 9 | 7 | 3 | 5 |
 
-Adjust presets using actual audience, risk, frequency, platform, and established identity.
+Adjust using actual audience, risk, frequency, platform, and established identity.
 
-## Conflict Rules
+## Visual Depth Routing
 
-- Trust and accessibility constrain variance and motion.
-- Required workflow complexity constrains minimalism.
-- Frequent product work may increase density and reduce variance.
-- Brand expression may increase variance, but cannot obscure offer, proof, cost, action, or accessibility.
-- Existing project identity constrains redesign values unless the identity is itself the documented problem.
-- If evidence is insufficient and two dial settings imply materially different outcomes, ask one focused question.
+- `deep`: first design, redesign, `layout`, `taste`, or explicit requests for a more designed, distinctive, or art-directed result.
+- `standard`: `polish`, visual critique, and bounded changes within an established system.
+- `off`: `repair`, `verify`, copy-only work, and high-risk behavior changes whose scope should remain surgical.
+
+Trust, accessibility, required complexity, and platform convention constrain visual depth. They do not require blandness.
+
+## Deep Artifact Contract
+
+For `deep`, stop after the Design Read and route to the `ux-visual-directions` companion Skill. It owns direction generation, scoring, temporary JSON creation, and deterministic validation.
+
+Do not write A/B directions in this Skill. Continue only after the companion validator emits `VISUAL_DIRECTIONS_PASS`. The validated artifact becomes implementation evidence and supplies:
+
+- Direction A and Direction B;
+- protected evidence;
+- automatic selection scores and rationale;
+- rejected constraints;
+- the selected memory point.
+
+Protected evidence includes defaults, workflows, field order and meaning, state semantics, legal or consent copy, analytics contracts, established brand identity, and platform conventions. Explicit requirements and effective runtime behavior outrank stale configuration seeds or migration leftovers. Report conflicting representations; do not normalize them without authority.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Visual Review"
+  short_description: "Deterministic gates and calibrated visual review"
+  default_prompt: "Use $ux-visual-review to validate rendered evidence before running an adaptive visual review."

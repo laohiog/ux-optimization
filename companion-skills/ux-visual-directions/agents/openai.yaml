@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Visual Directions"
+  short_description: "Generate and validate two visual directions"
+  default_prompt: "Use $ux-visual-directions to create and validate two implementable visual directions before UI implementation."

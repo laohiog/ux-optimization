@@ -1,0 +1,32 @@
+name: Validate Skill
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate Skill structure
+        run: python scripts/validate_skill.py
+
+      - name: Check context budgets
+        run: |
+          python scripts/estimate_context.py audit full
+          python scripts/estimate_context.py redesign full deep
+          python scripts/estimate_context.py polish full standard
+          python scripts/estimate_context.py repair delta
+          python scripts/estimate_context.py verify verify-only
+          python scripts/estimate_context.py audit quick

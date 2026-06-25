@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest an improvement to the Skill, references, examples, or validation suite.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What UX or agent workflow should this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should change?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - SKILL.md core
+        - references
+        - examples
+        - scripts
+        - tests
+        - companion skills
+        - documentation
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Acceptance criteria
+      description: How should this be verified?
+    validations:
+      required: true

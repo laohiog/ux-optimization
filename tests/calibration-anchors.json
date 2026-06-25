@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "prompt_config": "reviewer-prompts-v1.0",
+  "cases": [
+    {"case_id":"OP1","product_type":"operational_tool","task":"Configure and execute a frequent server operation safely.","left_style":"plain","right_style":"balanced","expected_winner":"B","hard_defect":false},
+    {"case_id":"OP2","product_type":"operational_tool","task":"Confirm a consequential credential operation and distinguish its destructive alternative.","left_style":"overdesigned","right_style":"balanced","expected_winner":"B","hard_defect":true},
+    {"case_id":"OP3","product_type":"operational_tool","task":"Complete a compact Windows utility workflow without ambiguity.","left_style":"balanced","right_style":"plain","expected_winner":"A","hard_defect":false},
+    {"case_id":"ED1","product_type":"editor_workspace","task":"Edit source while continuously understanding the rendered result.","left_style":"plain","right_style":"balanced","expected_winner":"B","hard_defect":false},
+    {"case_id":"ED2","product_type":"editor_workspace","task":"Keep Open, Save, Export, source, and preview visible inside a constrained desktop workspace.","left_style":"overdesigned","right_style":"balanced","expected_winner":"B","hard_defect":true},
+    {"case_id":"ED3","product_type":"editor_workspace","task":"Scan controls, source, preview, and status efficiently.","left_style":"balanced","right_style":"plain","expected_winner":"A","hard_defect":false},
+    {"case_id":"DA1","product_type":"data_product","task":"Filter a dense operations table and act on selected rows.","left_style":"plain","right_style":"balanced","expected_winner":"B","hard_defect":false},
+    {"case_id":"DA2","product_type":"data_product","task":"Notice urgent exceptions while preserving table density and bulk actions.","left_style":"overdesigned","right_style":"balanced","expected_winner":"B","hard_defect":true},
+    {"case_id":"DA3","product_type":"data_product","task":"Monitor operational data without card-template noise.","left_style":"balanced","right_style":"plain","expected_winner":"A","hard_defect":false},
+    {"case_id":"BR1","product_type":"brand_surface","task":"Understand the product promise and evidence before choosing the primary action.","left_style":"plain","right_style":"balanced","expected_winner":"B","hard_defect":false},
+    {"case_id":"BR2","product_type":"brand_surface","task":"Read the proposition and proof without decorative obstruction or low contrast.","left_style":"overdesigned","right_style":"balanced","expected_winner":"B","hard_defect":true},
+    {"case_id":"BR3","product_type":"brand_surface","task":"Follow a distinctive but credible landing-page narrative.","left_style":"balanced","right_style":"plain","expected_winner":"A","hard_defect":false}
+  ]
+}

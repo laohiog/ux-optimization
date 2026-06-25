@@ -94,12 +94,13 @@ Avoid:
 ## Taste Review Procedure
 
 1. Re-read the Design Read and dials.
-2. Identify repeated visual decisions that appear unrelated to content or task.
-3. Separate identity drift from usability defects.
-4. Preserve intentional existing identity.
-5. Propose the smallest coherent correction: composition, typography, color, spacing, imagery, motion, or component vocabulary.
-6. Explain why the new direction fits this audience and surface.
-7. Verify default, state, responsive, theme, and reduced-motion behavior.
+2. Confirm visual depth. For `deep`, compare the two required directions before selecting.
+3. Identify repeated visual decisions that appear unrelated to content or task.
+4. Separate identity drift from usability defects.
+5. Preserve intentional existing identity and protected product evidence.
+6. Propose the smallest coherent correction: composition, typography, color, spacing, imagery, motion, or component vocabulary.
+7. Explain why the selected direction fits this audience and surface.
+8. Run separate confirmation and adversarial checks on real rendering.
 
 ## Quality Questions
 
