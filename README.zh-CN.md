@@ -38,7 +38,7 @@ Use $ux-optimization quick to fix this form validation state. Output: Problem ->
 ```
 
 ```text
-Use $ux-optimization redesign full deep to improve this existing page. Preserve current behavior and verify rendered states.
+使用 $ux-optimization redesign full deep 改进这个现有界面。保留当前行为、数据流和框架。不要重写应用架构。尽可能验证渲染后的状态。
 ```
 
 只检查、不改文件时：
